@@ -1,0 +1,286 @@
+/* ================= SMALL PHONES (max-width: 480px) ================= */
+@media (max-width: 480px){
+
+    .Header{
+        width: 100%;
+        height: auto;
+        margin: 5px;
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    .Header::before{
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+    }
+
+    header h1{
+        font-size: 1.5rem;
+        line-height: 1.3;
+    }
+
+    header p{
+        width: 100%;
+        font-size: 0.9rem;
+    }
+
+    .search{
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search input{
+        padding: 8px;
+    }
+     .service{
+        width: 100%;
+        padding: 15px;
+        margin-top: 50px;
+    }
+
+    .servive-des{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .servive-des p{
+        width: 100%;
+        font-size: 0.9rem;
+    }
+
+    .card-main{
+        padding: 1rem;
+    }
+
+    .service-card--grid,
+    .service-card--grid2{
+        grid-template-columns: 1fr;
+    }
+
+    .service-bg img{
+        height: 220px;
+    }
+
+    .service-content{
+        bottom: 10px;
+        left: 10px;
+    }
+
+    .service-content h1{
+        font-size: 1.2rem;
+    }
+
+    .service-content p{
+        font-size: 0.8rem;
+    }
+     .contact-heading{
+        padding: 3rem 1rem;
+        margin: 5px;
+    }
+
+    .contact-heading h1{
+        font-size: 1.5rem;
+        max-width: 100%;
+    }
+
+    .contact-heading p{
+        font-size: 0.85rem;
+        max-width: 100%;
+    }
+
+    .contact-body{
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 15px;
+        min-height: auto;
+    }
+
+    .contact-image img{
+        height: 300px;
+    }
+
+    .form-panel{
+        padding: 1.5rem 1rem;
+    }
+
+    .form-panel h2{
+        font-size: 1.3rem;
+    }
+
+    .form-row{
+        grid-template-columns: 1fr;
+    }
+
+    .submit-btn{
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* ================= MOBILE (481px - 768px) ================= */
+@media (max-width: 768px){
+
+    .Header{
+        width: 100%;
+        height: 100vh;
+        margin: 5px;
+    }
+
+    .Header::before{
+        width: 100%;
+        height: 100%;
+    }
+
+    header{
+        margin-top: 150px;
+    }
+
+    header p{
+        width: 100%;
+    }
+
+    .search{
+        width: 100%;
+        flex-direction: column;
+    }
+        .service{
+        width: 100%;
+        margin-top: 70px;
+    }
+
+    .servive-des{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .servive-des p{
+        width: 100%;
+    }
+
+    .card-main{
+        padding: 1.5rem;
+    }
+
+    .service-card--grid,
+    .service-card--grid2{
+        grid-template-columns: 1fr;
+    }
+
+    .service-bg img{
+        height: 260px;
+    }
+    .contact-heading {
+    padding: 5rem 1rem;
+  }
+
+  .contact-heading h1 {
+    font-size: 1.7rem;
+  }
+
+  .contact-heading p {
+    font-size: 0.9rem;
+    max-width: 100%;
+  }
+
+  .contact-body {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    min-height: auto;
+  }
+
+  .contact-image img {
+    height: 400px;
+  }
+
+  .form-panel {
+    padding: 2rem 1rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .form-panel h2 {
+    font-size: 1.5rem;
+  }
+
+  .form-panel p {
+    font-size: 0.85rem;
+  }
+
+  .submit-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+}
+
+
+/* ================= TABLET (769px - 1024px) ================= */
+@media (min-width: 769px) and (max-width: 1024px){
+
+    header p{
+        width: 90%;
+    }
+
+    .search{
+        width: 80%;
+    }
+
+    .servive-des{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .servive-des p{
+        width: 100%;
+    }
+
+    .service-card--grid{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .service-card--grid2{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .service-bg img{
+        height: 241px;
+    }
+   .contact-heading {
+    padding: 8rem 3rem;
+  }
+
+  .contact-heading h1 {
+    font-size: 2.5rem;
+  }
+
+  .contact-heading p {
+    font-size: 1rem;
+    max-width: 85%;
+  }
+
+  .contact-body {
+    grid-template-columns: 1fr 1fr;
+    padding: 2rem;
+  }
+
+  .contact-image img {
+    height: 300px;
+  }
+
+  .form-panel h2 {
+    font-size: 2rem;
+  }
+
+  .form-panel p {
+    font-size: 1rem;
+  }
+
+    }

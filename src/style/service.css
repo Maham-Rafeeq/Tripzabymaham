@@ -1,0 +1,101 @@
+/* ================= BASE STYLES ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --h1: clamp(1.2rem, 2.677vw + 0.343rem, 4rem);
+  --p: clamp(1rem, 0.478vw + 0.847rem, 1.5rem);
+}
+
+.service {
+  width: 98.6%;
+  margin-inline: auto;
+  padding: 20px;
+  margin-top: 100px;
+}
+
+.service h1 {
+  font-size: var(--h1);
+  text-align: center;
+}
+
+.h1-top span {
+  margin-bottom: 10px;
+  color: rgba(110, 109, 109, 0.884);
+  font-size: var(--p);
+}
+
+.servive-des {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+  flex-wrap: wrap; /* mobile ke liye */
+  gap: 20px;
+}
+
+.servive-des p {
+  width: 50%;
+  font-size: var(--p);
+  background-color: rgba(233, 230, 230, 0.356);
+  color: rgba(0, 0, 0, 0.884);
+  padding: 10px;
+  border-radius: 20px;
+}
+
+/* CARD CONTAINER */
+.card-main {
+  padding: 3rem;
+  background-color: rgb(131, 130, 130);
+  border-radius: 20px;
+}
+
+/* GRID 1 */
+.service-card--grid {
+  display: grid;
+  grid-template-columns: 65% 34%;
+  gap: 20px;
+}
+
+/* GRID 2 */
+.service-card--grid2 {
+  display: grid;
+  grid-template-columns: 34% 65%;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* CARD STYLES */
+.service-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.service-bg img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.service-content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+}
+
+.service-content p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.service-content h1 {
+  font-size: var(--h1);
+  text-align: left;
+}
+

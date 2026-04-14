@@ -1,0 +1,17 @@
+:root{
+    --h1 :clamp(1.2rem, 2.677vw + 0.343rem, 4rem);
+    --p:clamp(1rem, 0.478vw + 0.847rem, 1.5rem);
+}
+
+button{
+    padding: 7px 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight:500;
+    font-family: poppins, sans-serif;
+}
